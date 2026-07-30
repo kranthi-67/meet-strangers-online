@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meet Strangers Online</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HOME -->
+    <div id="home">
+
+        <h1>🌍 Meet Strangers Online</h1>
+
+        <p class="subtitle">
+            Chat anonymously with people from around the world.
+        </p>
+
+        <div class="rules">
+
+            <h3>Welcome 👋</h3>
+
+            <p>
+                Meet Strangers Online lets you instantly connect with random
+                people worldwide.
+            </p>
+
+            <br>
+
+            <p>
+                Please be respectful and kind.
+                Bullying, harassment and hate speech are not allowed.
+            </p>
+
+            <br>
+
+            <p>
+                Never share passwords, addresses,
+                bank details or other private information.
+            </p>
+
+            <br>
+
+            <p>
+                If someone makes you uncomfortable,
+                simply press <b>Next Stranger</b>.
+            </p>
+
+        </div>
+
+        <div class="form">
+
+            <label>Name / Alias</label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name">
+
+            <label>Age</label>
+
+            <input
+                type="number"
+                id="age"
+                placeholder="Enter your age">
+
+            <label>Gender</label>
+
+            <select id="gender">
+
+                <option value="">Select Gender</option>
+
+                <option>Male</option>
+                <option>Female</option>
+                <option>Non-binary</option>
+                <option>Prefer not to say</option>
+
+            </select>
+
+            <div id="error"></div>
+
+            <button id="startBtn">
+                Start Texting
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- LOADING -->
+
+    <div id="loading">
+
+        <div class="spinner"></div>
+
+        <h2>Finding Someone...</h2>
+
+        <p>Please wait while we find a stranger.</p>
+
+        <div id="onlineCount">
+            🟢 0 users online
+        </div>
+
+    </div>
+
+    <!-- CHAT -->
+
+    <div id="chat">
+
+        <div class="chatHeader">
+
+            <h2 id="chatWith">
+                Connected
+            </h2>
+
+        </div>
+
+        <div id="messages"></div>
+
+        <div class="inputArea">
+
+            <input
+                id="messageInput"
+                type="text"
+                placeholder="Type a message...">
+
+            <button id="sendBtn">
+                Send
+            </button>
+
+        </div>
+
+        <div class="bottomButtons">
+
+            <button id="nextBtn">
+                🔄 Next Stranger
+            </button>
+
+            <button id="leaveBtn">
+                🚪 Leave
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
